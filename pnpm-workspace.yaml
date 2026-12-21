@@ -11,7 +11,7 @@ overrides:
   seroval-plugins: ^1.7.8
   # Keep Fastify's transitive security fixes on lockfile regeneration.
   fast-jwt: ^6.3.6
-  "@fastify/proxy-addr": ^5.1.2
+  "@fastify/proxy-addr": ^6.0.0
 
 allowBuilds:
   "@parcel/watcher": true
